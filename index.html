@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Earn Hub - No XAMPP Demo</title>
+    <meta name="description" content="E Earn Hub no XAMPP demo LMS website with admin panel, WhatsApp payment request, locked videos, and browser storage.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="#home">
+        <span class="brand-icon">E</span>
+        <span>E Earn Hub</span>
+    </a>
+
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#dashboard" data-auth-link>Dashboard</a>
+        <a href="#admin" data-admin-link>Admin Panel</a>
+        <button class="nav-button outline" id="logoutBtn" onclick="logout()">Logout</button>
+        <a class="nav-button" href="#login" id="loginBtn">Login</a>
+    </nav>
+</header>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+    <p>© 2026 E Earn Hub. No-XAMPP demo version. For real paid video protection, use backend hosting.</p>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
